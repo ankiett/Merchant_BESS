@@ -1,0 +1,22 @@
+# Last updated: Nov 24th, 2026
+# Notes:
+# ----------------------------------------------
+# Step 1: Run this cmd to create a new conda env for this project
+# conda create -n highs python=3.13
+#
+# Step 2: use conda activate to load the env
+# conda activate highs
+#
+# Step 3: use pip install to load these packages in the conda env
+# pip install -r requirements3.13.txt
+# ----------------------------------------------
+#
+
+pandas==3.1.1
+highspy==1.16.0
+openpyxl==3.1.5
+plotly==7.1.0
+
+
+
+
